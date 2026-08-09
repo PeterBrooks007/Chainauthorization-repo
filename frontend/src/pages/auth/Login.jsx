@@ -145,7 +145,7 @@ const Login = () => {
                   textAlign={"center"}
                   pt={2}
                 >
-                  Login with your Vixcapital Credendtials
+                  Login with your Chainconnect-network Credendtials
                 </Typography>
                 <Typography
                   variant="subtitle2"

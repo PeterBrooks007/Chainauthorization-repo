@@ -239,7 +239,7 @@ const HomeHeader = () => {
               handleOpenMenu();
             }}
           >
-            Connect Wallet
+            Claim
           </Button>
 
           {/* <IconButton onClick={handleOpenSettingsMenu}>
@@ -264,7 +264,7 @@ const HomeHeader = () => {
                 handleOpenMenu();
               }}
             >
-              Connect Wallet
+              Claim
             </Button>
           </Box>
         </Box>
