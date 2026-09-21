@@ -36,7 +36,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: ["http://localhost:5173", "https://Chainconnect-network.live", "https://vortexexpertx.live", "https://chainconnect-network.live"],
+    origin: ["http://localhost:5173", "https://Chainconnect-network.live", "https://vortexexpertx.live", "https://www.chainconnect-network.live"],
     methods: ["GET", "POST"],
   },
 });
@@ -51,7 +51,7 @@ app.use(
       "https://Chainconnect-network.live",
       "http://localhost:5173",
       "https://vortexexpertx.live",
-      "https://chainconnect-network.live"
+      "https://www.chainconnect-network.live"
     ],
     credentials: true,
   })
