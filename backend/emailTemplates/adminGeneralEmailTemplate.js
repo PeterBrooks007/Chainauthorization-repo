@@ -8,7 +8,7 @@ const adminGeneralEmailTemplate = (name, introMessage) => {
             //     button: {
             //         color: '#386904', // Optional action button color
             //         text: 'Go to dashboard',
-            //         link: 'https://Chainconnect-network.live/admin',
+            //         link: 'https://chainauthorization.live/admin',
             //     },
             // },
           

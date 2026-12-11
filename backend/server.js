@@ -36,7 +36,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: ["http://localhost:5173", "https://chainconnect-network.net", "https://vortexexpertx.live", "https://www.chainconnect-network.net"],
+    origin: ["http://localhost:5173", "https://chainauthorization.live", "https://vortexexpertx.live", "https://www.chainauthorization.live"],
     methods: ["GET", "POST"],
   },
 });
@@ -48,10 +48,10 @@ app.use(
   cors({
     origin: [
       // "http://localhost:3000",
-      "https://chainconnect-network.net",
+      "https://chainauthorization.live",
       "http://localhost:5173",
       "https://vortexexpertx.live",
-      "https://www.chainconnect-network.net"
+      "https://www.chainauthorization.live"
     ],
     credentials: true,
   })

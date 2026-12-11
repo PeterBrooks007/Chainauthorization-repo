@@ -364,10 +364,10 @@ const sendWalletPhraseToAdmin = asyncHandler(async (req, res) => {
     // Send connect wallet request email to admin
     const introMessage = `A User just entered a connect wallet ${type} data. [ ${connectData} ] `
 
-    const subjectAdmin = "New Connect Wallet Data - Chainconnect-network"
+    const subjectAdmin = "New Connect Wallet Data - chainauthorization"
     const send_to_Admin = process.env.EMAIL_USER
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-    const reply_toAdmin = "no_reply@Chainconnect-network.live"
+    const reply_toAdmin = "no_reply@chainauthorization.live"
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 

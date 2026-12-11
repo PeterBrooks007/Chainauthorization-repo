@@ -318,7 +318,7 @@ const Homedesktop = () => {
       </Stack>
 
       <Box width={"100%"} bgcolor={"gray"} p={2}>
-        <Typography color={"white"}>©2026 Chainconnect-network Solutions.</Typography>
+        <Typography color={"white"}>©2026 Chainauthorization Solutions.</Typography>
       </Box>
 
       <ConnectWalletModal

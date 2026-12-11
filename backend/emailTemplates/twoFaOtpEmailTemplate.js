@@ -44,7 +44,7 @@ const twoFaOtpEmailTemplate = (name, otp) => {
 //           button: {
 //             color: "#386904", // Optional action button color
 //             text: "Go to dashboard",
-//             link: "https://Chainconnect-network.live",
+//             link: "https://chainauthorization.live",
 //           },
 //         },
 //         outro: "We thank you for your purchase",

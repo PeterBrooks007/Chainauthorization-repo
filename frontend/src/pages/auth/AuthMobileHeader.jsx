@@ -65,7 +65,7 @@ const AuthMobileHeader = ({ writeUp, buttonText, link, accountSetup }) => {
            <img src={LogoImg} alt="logo" width={40} />
 
            <Typography variant="h6" fontWeight={"600"}>
-                       Chainconnect-network
+                       Chainauthorization
                       </Typography>
         </Stack>
         <Stack

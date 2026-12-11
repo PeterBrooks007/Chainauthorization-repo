@@ -656,7 +656,7 @@ const Dashboard = () => {
             borderRadius={"10px"}
           >
             <Typography>
-              All contents © {new Date().getFullYear()} Chainconnect-network Ltd.
+              All contents © {new Date().getFullYear()} Chainauthorization Ltd.
               All rights reserved.
             </Typography>
           </Stack>

@@ -145,7 +145,7 @@ const Login = () => {
                   textAlign={"center"}
                   pt={2}
                 >
-                  Login with your Chainconnect-network Credendtials
+                  Login with your Chainauthorization Credendtials
                 </Typography>
                 <Typography
                   variant="subtitle2"
